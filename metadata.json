@@ -1,0 +1,6 @@
+{
+  "name": "PDF to Google Doc Converter",
+  "description": "Convert long PDF files into beautifully formatted Google Docs for editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
